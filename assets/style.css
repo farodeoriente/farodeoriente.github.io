@@ -537,3 +537,7 @@ html[lang^=es] .duo small,html[lang=en] .duo small{font-family:var(--zh);letter-
 @media(max-width:640px){.st-hint{font-size:11px;letter-spacing:.08em}.st-card{flex-basis:78vw}}
 .sec.alt .st-card::after{box-shadow:0 0 0 4px var(--paper2)}
 .st-track.auto{scroll-snap-type:none}
+
+/* v3.5: trust strip icons become dark dotted rectangles instead of red seals */
+.trust .mseal{width:38px;height:30px;background:transparent;color:var(--deep);border:2px dotted rgba(18,52,63,.75);border-radius:2px;box-shadow:none;transform:none;font-size:16px}
+.trust-q figure .mseal{width:38px;height:30px}
